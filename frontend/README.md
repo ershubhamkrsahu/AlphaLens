@@ -38,8 +38,8 @@ AlphaLens is a premium, AI-powered trading companion designed to provide retail 
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-repo/alphalens.git
-   cd alphalens
+   git clone https://github.com/ershubhamkrsahu/AlphaLens.git
+   cd AlphaLens/frontend
    ```
 
 2. Install dependencies:
@@ -48,7 +48,7 @@ AlphaLens is a premium, AI-powered trading companion designed to provide retail 
    ```
 
 3. Configure environment variables:
-   Create a `.env.local` file in the root directory and add your keys:
+   Create a `.env.local` file in the frontend directory and add your keys:
    ```env
    NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=...
    CLERK_SECRET_KEY=...
